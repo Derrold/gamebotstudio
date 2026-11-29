@@ -2,12 +2,12 @@
   "version": "0.0.30",
   "display": "V0.30",
   "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.30.zip",
-  "sha256": "3e1d72c5c4842667de92fceb2bbf5a61121981e8dc8371906a8f6d2d62a1c569",
+  "sha256": "fafefc77e1d07e0311685abc0c706c9e95cbe0534377903ce1048c734fa8f85f",
   "size": 3279249,
   "released": "2026-11-29",
   "notes": "GameDevelopmentBot V0.30: the game you describe now comes out the way you described it. Items with ammo and firing really work (the count you wrote, visible projectiles), the plan no longer invents or repeats tasks, and goals use only your words. Also fixed: 3D setup download on new PCs, generated 3D models keep their texture and get a real-world size, a chat message when your build is ready, clearer trial and setup messages, and a finished build is never marked as stopped. Give it a picture of one object (PNG/JPG) and it builds a textured 3D model (GLB + FBX, copied into your Unity project) on your own GPU - NVIDIA or AMD with 8 GB VRAM. The first time, a one-time background setup (about 20 GB, ~25 GB free disk) picks the right build for your graphics card. Needs 16 GB RAM with the Windows pagefile on (32 GB recommended). Powered by Tencent Hunyuan3D 2 (Tencent Hunyuan 3D 2.0 Community License). You can buy and use GameDevelopmentBot everywhere; in the EU, UK and South Korea the 3D generation engine (picture-to-3D) is turned off and everything else works.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "2a1dafc83cf8aeec11eca3418491a4e182af8e4779a1cb834bb3a56b78a491c0",
-  "setup_size": 4900988,
-  "signature": "ry4tLDZQ+yYaz6eOAf98MEnBX5/Qb/El7ryWnH+TESiHCcDPLgz5K0EGt+asu8mqQexl+8UVVhx9JtFuuvckCA=="
+  "setup_sha256": "d4eb9ebccb17d168af4ca79733620c95a59fbaa8aa784b33354009e093a8b90f",
+  "setup_size": 4900990,
+  "signature": "HUcL4CBgTRLULyAypmsOfnDGsTtGPOsh7zXGA8NvoXJa9e7Z38zGJ2b46EDlsv7V6Ga8vc849fwc78VByjDHBg=="
 }

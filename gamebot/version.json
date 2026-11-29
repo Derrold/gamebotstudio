@@ -1,13 +1,13 @@
 {
-  "version": "0.0.29",
-  "display": "V0.29",
-  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.29.zip",
-  "sha256": "c8bd6abae37f068275335b0f8891862435571d309ecb64acc8d06ac2a293e075",
-  "size": 2964544,
-  "released": "2026-11-28",
-  "notes": "GameDevelopmentBot V0.29: picture -> 3D model, now more reliable in chat (it always runs the real 3D generator for your picture and frees the graphics card first). Give it a picture of one object (PNG/JPG) and it builds a textured 3D model (GLB + FBX, copied into your Unity project) on your own GPU - NVIDIA or AMD with 8 GB VRAM. The first time, a one-time background setup (about 20 GB, ~25 GB free disk) picks the right build for your graphics card. Needs 16 GB RAM with the Windows pagefile on (32 GB recommended). Powered by Tencent Hunyuan3D 2 (Tencent Hunyuan 3D 2.0 Community License). GameDevelopmentBot is not available in the EU, UK or South Korea.",
+  "version": "0.0.30",
+  "display": "V0.30",
+  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.30.zip",
+  "sha256": "77afa4ffaae0cc68b1432d80530b334448c3949389b36f4992d7258d6b0fc42d",
+  "size": 3279247,
+  "released": "2026-11-29",
+  "notes": "GameDevelopmentBot V0.30: the game you describe now comes out the way you described it. Items with ammo and firing really work (the count you wrote, visible projectiles), the plan no longer invents or repeats tasks, and goals use only your words. Also fixed: 3D setup download on new PCs, generated 3D models keep their texture and get a real-world size, a chat message when your build is ready, clearer trial and setup messages, and a finished build is never marked as stopped. Give it a picture of one object (PNG/JPG) and it builds a textured 3D model (GLB + FBX, copied into your Unity project) on your own GPU - NVIDIA or AMD with 8 GB VRAM. The first time, a one-time background setup (about 20 GB, ~25 GB free disk) picks the right build for your graphics card. Needs 16 GB RAM with the Windows pagefile on (32 GB recommended). Powered by Tencent Hunyuan3D 2 (Tencent Hunyuan 3D 2.0 Community License). You can buy and use GameDevelopmentBot everywhere; in the EU, UK and South Korea the 3D generation engine (picture-to-3D) is turned off and everything else works.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "550b76ff91fb7fe7c0b5b4c101df91d0eefb8d8c77d04abd024ed0c03d904ef0",
-  "setup_size": 4882003,
-  "signature": "qT4M3L8luctV1wi2VhKueB+LHrE6vHrx6NzJNe5Qrjtq/SNEqA7hw9yCkjHemPRaK89CsFep20ARx8+vtj2gAg=="
+  "setup_sha256": "c61f41b03ec52b6ac8a03e878eaf868e80fd743681a30488940fe7fbaaf10d4a",
+  "setup_size": 4901021,
+  "signature": "FkRSVU7zRKm3gem9/tnmoFmsF4Cs6aEKGmSDAhsexzCZF5v/NrWxfoWBU99CnISLYjHpoYwQJg5eXhaU/DmfBw=="
 }

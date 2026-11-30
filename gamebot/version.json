@@ -1,13 +1,13 @@
 {
-  "version": "0.0.31",
-  "display": "V0.31",
-  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.31.zip",
-  "sha256": "48ecf3d4c5d0da68f1b2cfc0beb210270cf30b6667bc947722ecd46622498991",
-  "size": 3280202,
-  "released": "2026-11-29",
-  "notes": "GameDevelopmentBot V0.31: the window no longer opens all white and gets stuck (Not Responding) at startup, and an in-app update can replace GameBot.exe even while the app is running (it renames the locked launcher first). V0.30 is included: the game you describe now comes out the way you described it. Items with ammo and firing really work (the count you wrote, visible projectiles), the plan no longer invents or repeats tasks, and goals use only your words. Also fixed: 3D setup download on new PCs, generated 3D models keep their texture and get a real-world size, a chat message when your build is ready, clearer trial and setup messages, and a finished build is never marked as stopped. Give it a picture of one object (PNG/JPG) and it builds a textured 3D model (GLB + FBX, copied into your Unity project) on your own GPU - NVIDIA or AMD with 8 GB VRAM. The first time, a one-time background setup (about 20 GB, ~25 GB free disk) picks the right build for your graphics card. Needs 16 GB RAM with the Windows pagefile on (32 GB recommended). Powered by Tencent Hunyuan3D 2 (Tencent Hunyuan 3D 2.0 Community License). You can buy and use GameDevelopmentBot everywhere; in the EU, UK and South Korea the 3D generation engine (picture-to-3D) is turned off and everything else works.",
+  "version": "0.0.32",
+  "display": "V0.32",
+  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.32.zip",
+  "sha256": "0d7ba7a66ae5a1f17838352e2f4861404a150648c9faafc3d2adee20449434c5",
+  "size": 3368971,
+  "released": "2026-11-30",
+  "notes": "GameDevelopmentBot V0.32: Setup now installs Python, Ollama and the AI model for you and closes a running GameDevelopmentBot first. Games follow your words more closely: colours you ask for (a red truck, an orange sky) are applied and checked, no trees in a desert or city game, rivals use real vehicle models, enemies never look like a plain copy of the player without telling you, and the first zombie waves give you a fair start. The model list is filled on first launch, the window no longer turns white after you close a game, 'rebuild' in an older game's chat rebuilds that game, and no more 'tasklist.exe - Application Error' pop-ups. Also: the camera always stays on your player, clothing and sign colours you name (a red jacket, purple neon signs) are applied, 'no trees' also removes green grass and hills, night games stay bright enough to play, Setup sends your license key privately and closes Ollama's welcome window, and the progress bar follows the job you are on.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "ad4e3ee1370afad9f5ebd2e8c27b55008c4cdb4ec5f44b7e666b17889fbf9331",
-  "setup_size": 4901014,
-  "signature": "+v4WnWo38kcyALd18i0s4M/5RrcXCWzR+OANkafAKsgC5TzcoMjBMIhRoasRHw8HbAEDVjwbaKDXSAQk/vxAAg=="
+  "setup_sha256": "19ff48a451b5ce3553c1b9af3c60943d94ebc779d435e9e4cfc19fafa5777eb2",
+  "setup_size": 4960416,
+  "signature": "iG93nO7w98TaSHYrd3Z5mS8QhEzi+uSduRrqTRauJDKec14fLA+IARH9f57DOdaAlYEKeiQK1ppOaPJnQ302Aw=="
 }

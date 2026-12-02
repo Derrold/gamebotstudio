@@ -46,6 +46,9 @@
       <li><a href="#faq">FAQ</a></li>
       <li><a href="how-to-prompt.html">How to prompt</a></li>
     </ul>
+    <div class="nav-buy">
+      <a class="btn btn-primary btn-sm" href="#waitlist">Join the waitlist</a>
+    </div>
   </div>
 </header>
 
@@ -70,7 +73,21 @@
       <h1>GameDevelopmentBot: your local <span class="chrome">automatic game studio</span>.</h1>
       <p class="note">by AlphaMax Studios</p>
       <p class="lead">GameDevelopmentBot is a local AI studio assistant that runs the game-dev pipeline for you — from pitch and design to a playable start in Unity or Unreal, then assets, Blender one-of-a-kind pieces, docs, legal, QA and Steam prep. Offline AI built in, or bring your own. It runs on your own PC with unlimited local LLM use. No cloud usage caps.</p>
-      <div class="cta cta-center">
+      <p class="coming-soon-line"><strong>Coming soon to Steam and Epic.</strong></p>
+      <p class="note waitlist-why">Join the waitlist and we'll email you when GameDevelopmentBot is available.</p>
+      <form class="waitlist-form" action="https://formsubmit.co/ajax/alphamaxstudios@gmail.com" method="POST" id="waitlist">
+          <input type="hidden" name="_subject" value="GameDevelopmentBot waitlist signup">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="waitlist-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="waitlist-row">
+            <label class="visually-hidden" for="waitlist-email-hero">Email</label>
+            <input type="email" name="email" id="waitlist-email-hero" required placeholder="you@email.com" autocomplete="email">
+            <button type="submit" class="btn btn-primary">Join the waitlist</button>
+          </div>
+          <p class="waitlist-msg" role="status" hidden></p>
+          <p class="note waitlist-privacy">We'll only email you about the launch.</p>
+      </form>
+      <div class="cta">
         <a class="btn btn-ghost" href="#pipeline">See how it works</a>
       </div>
       <div class="pills">
@@ -198,7 +215,7 @@
         <div class="card"><h3>Unity / Unreal (optional)</h3><p>Needed if you want GameDevelopmentBot to open and build the project. With Unreal Editor installed, GameDevelopmentBot can create the Unreal project and package a playable Windows build. Blender helps for one-of-a-kind assets.</p></div>
         <div class="card"><h3>Memory (RAM)</h3><p>16 GB RAM minimum with the Windows pagefile turned on (the default); 32 GB recommended, especially for picture &rarr; 3D generation.</p></div>
         <div class="card"><h3>Disk space</h3><p>About 25 GB free for the one-time picture &rarr; 3D setup, plus room for local AI models (several GB each) and your projects.</p></div>
-        <div class="card"><h3>Where it&rsquo;s available</h3><p>You can buy and use GameDevelopmentBot everywhere Stripe checkout works. In the European Union, the United Kingdom and South Korea your region blocks the 3D generation engine (picture-to-3D): the 3D generator&rsquo;s license (Tencent Hunyuan 3D 2.0 Community License) does not cover those regions, so the app turns that one feature off and never downloads it there. Everything else in GameDevelopmentBot works.</p></div>
+        <div class="card"><h3>Where it&rsquo;s available</h3><p>GameDevelopmentBot is coming soon to Steam and Epic. In the European Union, the United Kingdom and South Korea your region blocks the 3D generation engine (picture-to-3D): the 3D generator&rsquo;s license (Tencent Hunyuan 3D 2.0 Community License) does not cover those regions, so the app turns that one feature off and never downloads it there. Everything else in GameDevelopmentBot works.</p></div>
         <div class="card"><h3>Internet</h3><p>Needed to install GameDevelopmentBot and Ollama and to download models. Day-to-day local AI runs on your PC with no cloud LLM subscription. Downloading assets, web research, optional cloud models, and other online steps still need a connection. Cloud models send prompts off the PC.</p></div>
       </div>
     </div>
@@ -224,18 +241,29 @@
 
   <section id="pricing">
     <div class="wrap">
-      <div class="price">
-        <span class="tag">Available now</span>
+      <div class="price" id="buy">
+        <span class="tag">Coming soon</span>
         <h2 style="margin-top:14px">GameDevelopmentBot Early Access</h2>
+        <p class="coming-soon-line"><strong>Coming soon to Steam and Epic.</strong></p>
         <div class="amt">$99 <small>launch price · one-time</small></div>
         <p class="muted">Early Access is a tester build plus a one-time license for one PC. The full release price is TBD and will be higher. All sales are final, except where the law requires a refund.</p>
-        <div class="cta" style="justify-content:center">
-          <a id="buy" class="btn btn-primary" data-checkout="stripe" href="https://buy.stripe.com/9B63cu5h60bR39AdtjgUM00" target="_blank" rel="noopener noreferrer">Buy with Stripe</a>
-        </div>
-        <p class="note"><strong>EU, UK and South Korea:</strong> you can buy GameDevelopmentBot, but your region blocks the 3D generation engine (picture-to-3D). Everything else works. Checkout asks for your country of residence.</p>
-        <p class="pay-methods">Secure checkout by <strong>Stripe</strong>. Your license key, the GameDevelopmentBot Setup download and the built-in AI model download appear on this page right after you pay.</p>
+        <form class="waitlist-form" action="https://formsubmit.co/ajax/alphamaxstudios@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="GameDevelopmentBot waitlist signup">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" class="waitlist-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="waitlist-row">
+            <label class="visually-hidden" for="waitlist-email-pricing">Email</label>
+            <input type="email" name="email" id="waitlist-email-pricing" required placeholder="you@email.com" autocomplete="email">
+            <button type="submit" class="btn btn-primary">Notify me at launch</button>
+          </div>
+          <p class="waitlist-msg" role="status" hidden></p>
+          <p class="note waitlist-privacy">We'll only email you about the launch.</p>
+        </form>
+        <p class="pay-methods"><strong>Coming soon to Steam and Epic.</strong> Checkout is not open on this site. Enter your email and we'll notify you when Early Access is available.</p>
+        <p class="note"><strong>EU, UK and South Korea:</strong> when GameDevelopmentBot launches, the 3D generation engine (picture-to-3D) is blocked in your region. Everything else works.</p>
         <p class="note legal">Early Access is unfinished tester software: features may change or break. The license is personal and non-transferable, except an approved license transfer. One purchase is one PC. You may not copy, resell, or redistribute the software, playbooks, or Alphamax designs. Games you create with GameDevelopmentBot are yours. If a payment is disputed, charged back, reversed, or fails to clear, AlphaMax Studios / GameDevelopmentBot may immediately revoke the license key and disable download access. You must not keep using the product after it is revoked. See the <a href="eula.html">EULA</a> and <a href="privacy.html">Privacy Policy</a>.</p>
-        <p class="note">Questions or download help: <a href="mailto:alphamaxstudios@gmail.com">alphamaxstudios@gmail.com</a></p>
+        <p class="note waitlist-legal">No checkout and no payment on this page. Use the form above to join the waitlist.</p>
+        <p class="note">Questions: <a href="mailto:alphamaxstudios@gmail.com">alphamaxstudios@gmail.com</a></p>
       </div>
     </div>
   </section>
@@ -250,15 +278,15 @@
       <details><summary>Does it need the cloud or a subscription?</summary><p>No cloud LLM subscription is required. GameDevelopmentBot&rsquo;s own offline model is the default, so local use has no cloud usage caps or per-message fees. You can optionally use a cloud model with your own API key; that path does send prompts off the PC.</p></details>
       <details><summary>Does daily use need the internet?</summary><p>Local AI chat and generation run on your PC after setup. Internet is required to install GameDevelopmentBot and Ollama and to download models the first time. You still need a connection when GameDevelopmentBot downloads assets, does web research, uses an optional cloud model, or anything else that pulls from the network.</p></details>
       <details><summary>Does it publish to Steam for me?</summary><p>It prepares store copy and checklists. Steam tax forms, App ID purchases and release clicks always stay with you.</p></details>
-      <details><summary>Where is GameDevelopmentBot available?</summary><p>Everywhere Stripe checkout works. In the European Union, the United Kingdom and South Korea your region blocks the 3D generation engine: GameDevelopmentBot’s picture &rarr; 3D generator uses Tencent Hunyuan3D 2, whose license does not apply in those regions, so the app turns picture &rarr; 3D off there and shows a notice. Everything else in GameDevelopmentBot works.</p></details>
+      <details><summary>Where is GameDevelopmentBot available?</summary><p>Coming soon to Steam and Epic. In the European Union, the United Kingdom and South Korea your region blocks the 3D generation engine: GameDevelopmentBot’s picture &rarr; 3D generator uses Tencent Hunyuan3D 2, whose license does not apply in those regions, so the app turns picture &rarr; 3D off there and shows a notice. Everything else in GameDevelopmentBot works.</p></details>
       <details><summary>How does picture &rarr; 3D work?</summary><p>Ask GameDevelopmentBot to turn a picture (PNG or JPG of one object) into a 3D model. The first time, it runs a one-time setup in the background (about 20 GB download, ~25 GB disk) that picks the right build for your NVIDIA or AMD card. Each model takes about 1&ndash;2 minutes on a fast NVIDIA card and about 6&ndash;15 minutes on an 8 GB AMD RX 6600, and lands in your game’s Art/Generated3D folder and Unity project as FBX + GLB with textures. Needs 16 GB RAM with the pagefile on; 32 GB recommended.</p></details>
       <details><summary>What GPU do I need?</summary><p>NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer, with at least 8 GB VRAM; 12 GB recommended. GameDevelopmentBot automatically picks the AI model for your card. On supported AMD cards it uses Vulkan when needed, sizes context for 8 GB VRAM, and retries at a lower context if the driver resets instead of hanging. CPU-only is much slower and is not recommended.</p></details>
       <details><summary>What languages does the app support?</summary><p>The current GameDevelopmentBot build includes a language/region selector, so the app UI is multi-language. Choose your language and region in the app.</p></details>
-      <details><summary>How do I buy?</summary><p>Use the Buy with Stripe button in the <a href="#pricing">Pricing</a> section. Checkout is handled securely by Stripe. After you pay, your license key, the Setup download and the built-in AI model download appear on the page right after checkout. One purchase is one PC. Early Access is tester software, and all sales are final, except where the law requires a refund. See the <a href="eula.html">EULA</a>. Questions: <a href="mailto:alphamaxstudios@gmail.com">alphamaxstudios@gmail.com</a>.</p></details>
+      <details><summary>How do I buy?</summary><p>Checkout is not open on this site. GameDevelopmentBot is coming soon to Steam and Epic. Join the <a href="#waitlist">waitlist</a> and we'll email you when Early Access is available. One purchase is one PC. Early Access is tester software, and all sales are final, except where the law requires a refund. See the <a href="eula.html">EULA</a>. Questions: <a href="mailto:alphamaxstudios@gmail.com">alphamaxstudios@gmail.com</a>.</p></details>
       <details><summary>Is my work private?</summary><p>Yes, with the default local model. GameDevelopmentBot runs on your PC, and your chats and projects stay there unless you choose to send them. If you pick a cloud model in Settings, those prompts leave the PC. API keys stay on the PC, encrypted, and are not included in bug reports. Update checks only ask this website for version information. A license check, if used, sends only the license key, a hashed machine ID, and the app version. Bug reports go out only when you press send. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
       <details><summary>Refunds and licensing?</summary><p>All sales are final, except where the law requires a refund. GameDevelopmentBot is a digital good. The license is personal and non-transferable, except an approved license transfer. One purchase is for one PC. After you buy, your license key and download link appear on the page right after checkout. GameDevelopmentBot binds to the computer it is installed on. Moving to a new PC needs a new purchase or an approved license transfer. You may not copy, resell, or redistribute the software, playbooks, or Alphamax designs. Games you create with GameDevelopmentBot are yours. If a payment is disputed, charged back, reversed, or fails to clear, Alphamax Studios / GameDevelopmentBot may immediately revoke the license key and disable download access. You must not keep using the product after it is revoked. Software is provided as-is.</p></details>
       <details><summary>Is GameDevelopmentBot a good gift for kids?</summary><p>Yes. It can be a Christmas or holiday gift for young game makers. It is recommended for ages 13 and up, or 10 and up with a parent. The parent or legal guardian buys and owns the license, and is responsible for the child’s use. Everything stays on the family PC when you use the default local model: there are no accounts for kids, and chat data is not sent anywhere. If someone chooses a cloud model in Settings, those prompts leave the PC. Please check the PC first — GameDevelopmentBot needs an NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer, with at least 8 GB VRAM; 12 GB recommended. See <a href="#gift">A great gift for young game makers</a> and the <a href="eula.html">EULA</a>.</p></details>
-      <details><summary>Will the price stay $99?</summary><p>$99 is the launch price. The full release price is TBD and will be higher. Buy during Early Access to lock in the $99 launch price.</p></details>
+      <details><summary>Will the price stay $99?</summary><p>$99 is the launch price. The full release price is TBD and will be higher. Join the waitlist above to be notified when Early Access is available.</p></details>
       <details><summary>Do I need Unity?</summary><p>Only if you want the project opened and built in Unity. With Unreal Editor installed, GameDevelopmentBot can create the Unreal project and package a playable Windows build the same way. Design, docs, Blender assets and prep steps work without either engine.</p></details>
     </div>
   </section>
@@ -282,12 +310,11 @@
 <script>
 (function () {
   // BUY_LIVE=false keeps public checkout on Coming soon.
-  // One-line flip: set BUY_LIVE to true to show the Stripe card checkout buttons.
-  var BUY_LIVE = true;
+  // One-line flip: set BUY_LIVE to true only after Derrold turns sales back on,
+  // and only then put a payment URL in CHECKOUT. Do not publish payment links while this is false.
+  var BUY_LIVE = false;
   var LICENSE_API = "https://gamebot-licenses.alphamaxstudios.workers.dev";
-  var CHECKOUT = {
-    stripe: "https://buy.stripe.com/9B63cu5h60bR39AdtjgUM00"
-  };
+  var CHECKOUT = {};
   if (BUY_LIVE) {
     document.body.classList.add("buy-live");
     document.querySelectorAll(".when-live").forEach(function (el) { el.hidden = false; });
@@ -300,6 +327,59 @@
       el.rel = "noopener noreferrer";
     });
   }
+  document.querySelectorAll("form.waitlist-form").forEach(function (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var email = form.querySelector('input[type="email"]');
+      var honey = form.querySelector('input[name="_honey"]');
+      if (honey && honey.value) return;
+      if (!email || !email.value) return;
+      var btn = form.querySelector('button[type="submit"]');
+      var msg = form.querySelector(".waitlist-msg");
+      if (btn) btn.disabled = true;
+      if (msg) {
+        msg.hidden = false;
+        msg.className = "waitlist-msg";
+        msg.textContent = "Sending\u2026";
+      }
+      fetch("https://formsubmit.co/ajax/alphamaxstudios@gmail.com", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({
+          email: email.value,
+          _replyto: email.value,
+          _subject: "GameDevelopmentBot waitlist signup",
+          _captcha: "false",
+          _honey: "",
+          source: "gamedevelopmentbot.com waitlist"
+        })
+      }).then(function (res) { return res.json().then(function (data) { return { ok: res.ok, data: data }; }); })
+        .then(function (result) {
+          var data = result.data || {};
+          var ok = result.ok || data.success === true || data.success === "true";
+          if (msg) {
+            msg.hidden = false;
+            if (ok) {
+              msg.className = "waitlist-msg waitlist-success";
+              msg.textContent = "You're on the list!";
+              email.disabled = true;
+            } else {
+              if (btn) btn.disabled = false;
+              msg.className = "waitlist-msg waitlist-error";
+              msg.textContent = "Couldn't submit. Try again.";
+            }
+          }
+        })
+        .catch(function () {
+          if (btn) btn.disabled = false;
+          if (msg) {
+            msg.hidden = false;
+            msg.className = "waitlist-msg waitlist-error";
+            msg.textContent = "Couldn't submit. Try again.";
+          }
+        });
+    });
+  });
   var params = new URLSearchParams(window.location.search);
   if (params.get("paid") !== "1") return;
   var note = document.getElementById("paid-note");

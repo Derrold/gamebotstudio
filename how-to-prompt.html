@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to prompt GameDevelopmentBot — AlphaMax Studios</title>
-<meta name="description" content="How to describe your game to GameDevelopmentBot 0.0.32: paste your whole plan in one message, turn a picture into a 3D model, at most one question, every task done in order, real models instead of gray placeholders, after-build changes, and how to work on a Unity or Unreal project you already built.">
+<meta name="description" content="How to describe your game to GameDevelopmentBot 0.0.32: paste your whole plan in one message, turn a picture into a 3D model, at most one question, every task done in order, real models instead of gray placeholders, after-build changes, and how to work on a Unity project you already built.">
 <meta property="og:title" content="How to prompt GameDevelopmentBot">
 <meta property="og:site_name" content="GameDevelopmentBot">
 <meta property="og:type" content="website">
@@ -64,11 +64,11 @@
 Win by clearing all enemies.</pre>
     <p>GameDevelopmentBot works out the title, genre, engine, core loop, story, goals, setting and art style from your plan. Anything you did not say gets a sensible default, and it shows you what it picked so you can change it later. It then asks <strong>one</strong> combined question only when something is truly required:</p>
     <ul>
-      <li><strong>Engine</strong>, only if both Unity and Unreal are installed and you did not name one.</li>
-      <li><strong>Assets</strong>, only if the game needs something you have no pack for (answer &ldquo;blender&rdquo;, &ldquo;placeholder&rdquo; or &ldquo;store&rdquo;, for all of them or per item).</li>
+      <li><strong>Engine:</strong> Unity standalone on Windows 10 or 11, 64-bit. GameDevelopmentBot builds a normal Unity project on your PC.</li>
+      <li><strong>Assets</strong>, only if the game needs something you have no pack for (answer &ldquo;placeholder&rdquo; or &ldquo;store&rdquo;, for all of them or per item).</li>
     </ul>
     <p>Anything you don't answer uses the default (Unity, and placeholders for missing packs). Say <strong>just do it</strong> or <strong>use defaults</strong> in your plan and it skips the question and starts right away. It never goes back to the start of the questions.</p>
-    <p>Each item in your list is then done in order, and the reply says what happened to each one: lighting, weather, time of day, colours, enemy counts and bosses go straight into the build; objects you name (a barn, a tower) are modelled in Blender; other gameplay features are written as C# and checked with Unity's compiler first. If an item can't be done, it says so plainly and leaves the rest of the game working. Genre, when you name one, is matched to the official 19: Action, Adventure, RPG, Shooter / FPS, Strategy, Simulation, Sports, Racing, Fighting, Horror, Platformer, Puzzle, Open World, Survival, Sandbox, Stealth, Battle Royale, MOBA and MMORPG.</p>
+    <p>Each item in your list is then done in order, and the reply says what happened to each one: lighting, weather, time of day, colours, enemy counts and bosses go straight into the build; objects you name (a barn, a tower) are added in the Unity project; other gameplay features are written as C# and checked with Unity's compiler first. If an item can't be done, it says so plainly and leaves the rest of the game working. Racing is our most polished genre (Supported). Shooter, RPG, and Action/Adventure are Experimental in Early Access and improving with every update. Expansions during Early Access are included.</p>
     <p>A short message like &ldquo;make an fps&rdquo; still works: then GameDevelopmentBot asks the basic questions one at a time.</p>
 
     <h2>2. Good answers vs. vague ones</h2>
@@ -102,29 +102,26 @@ Win by clearing all enemies.</pre>
     <p>On Unity, this step comes <strong>before</strong> the build. GameDevelopmentBot scans packs you already have on this PC and plans what the game needs (ground and terrain, trees and grass, buildings, props, characters, vehicles, and so on). If a need has no pack, it asks what to do:</p>
     <ol>
       <li>Use free Unity Asset Store packs: click Add to My Assets, then in Unity go to Window &gt; Package Manager &gt; My Assets and click Download. Say &ldquo;open my assets&rdquo; if you want that window opened for you.</li>
-      <li>Have it model the item in Blender and import it.</li>
+      <li>Turn a picture of the item into a 3D model and import it (see section 4).</li>
       <li>Use a simple placeholder for now.</li>
     </ol>
-    <p>You can answer for everything at once (&ldquo;2&rdquo; or &ldquo;blender&rdquo;) or per item (&ldquo;trees blender&rdquo;). When the plan looks right, say <strong>build</strong> to start. Only say &ldquo;just build&rdquo; or &ldquo;continue with placeholders&rdquo; if you are fine with gray blocks for now and want to swap packs in later.</p>
+    <p>You can answer for everything at once (&ldquo;2&rdquo; or &ldquo;placeholder&rdquo;) or per item (&ldquo;trees placeholder&rdquo;). When the plan looks right, say <strong>build</strong> to start. Only say &ldquo;just build&rdquo; or &ldquo;continue with placeholders&rdquo; if you are fine with gray blocks for now and want to swap packs in later.</p>
     <p>To get real models:</p>
     <ul>
-      <li>Download the Unity Asset Store or Fab packs you already own <strong>before</strong> you rely on them. Unity: Window &gt; Package Manager &gt; My Assets &gt; Download. Unreal: Epic Games Launcher &gt; Unreal Engine &gt; Library (Fab) &gt; Add to Project.</li>
-      <li>GameDevelopmentBot scans downloaded packs in the Unity Asset Store cache and packs already inside your own Unity projects under Documents\UnityProjects. It also looks at the Epic VaultCache for Unreal. Packs you own in your account but have not downloaded on this PC will not show up yet.</li>
+      <li>Download the Unity Asset Store packs you already own <strong>before</strong> you rely on them. In Unity: Window &gt; Package Manager &gt; My Assets &gt; Download.</li>
+      <li>GameDevelopmentBot scans downloaded packs in the Unity Asset Store cache and packs already inside your own Unity projects under Documents\UnityProjects. Packs you own in your account but have not downloaded on this PC will not show up yet.</li>
       <li>Say <strong>my assets</strong> to see the list, then a pack number or name to use one. After a new download, say <strong>rescan</strong> or <strong>use my assets</strong> &mdash; you do not need to restart GameDevelopmentBot.</li>
       <li>Prefer packs for ground and terrain, buildings and props, characters, and vehicles, plus anything else the plan lists for your genre (trees, weapons, audio, and so on).</li>
     </ul>
     <p>GameDevelopmentBot cannot complete a Unity sign-in for you. Sign in to Unity Hub or the editor yourself, then download the packs. One or two downloads is enough to start; it will not bulk-download your whole library.</p>
-    <p>For Unreal, the pre-build pack plan above is skipped. After the Unreal build, GameDevelopmentBot asks about assets one at a time. You can describe what you want (it can model it in Blender), say &ldquo;my assets&rdquo;, say &ldquo;free&rdquo; for a CC0 pick (Kenney, Quaternius, Poly Haven), or say &ldquo;skip&rdquo;.</p>
-
     <h2>4. Turn a picture into a 3D model (new in 0.0.28)</h2>
     <p>Have a picture of one thing you want in your game &mdash; a deer, a car, a watchtower? GameDevelopmentBot can turn a <strong>PNG or JPG of one object</strong> into a textured 3D model on your own graphics card (NVIDIA or AMD, 8 GB VRAM). Give it the file path in plain words:</p>
     <pre class="prompt-ex" tabindex="0">Turn this picture into a 3D model for Pinewatch: C:\Users\Me\Pictures\watchtower.png</pre>
     <ul>
       <li><strong>First time:</strong> it starts a one-time setup in the background (about 20 GB download; keep about 25 GB free). Keep chatting, and ask again when it says the 3D generator is ready.</li>
       <li><strong>How long:</strong> about 1&ndash;2 minutes per model on a fast NVIDIA card, about 6&ndash;15 minutes on an 8 GB AMD card (longer if other programs are using the graphics card).</li>
-      <li><strong>Where it goes:</strong> GLB and FBX files in the game&rsquo;s <code>Art\Generated3D</code> folder. On Unity it is also copied into the project under <code>Assets</code> and the game is rebuilt. On Unreal, import the FBX (or GLB) from that folder.</li>
+      <li><strong>Where it goes:</strong> GLB and FBX files in the game&rsquo;s <code>Art\Generated3D</code> folder. They are also copied into the Unity project under <code>Assets</code> and the game is rebuilt.</li>
       <li><strong>Best pictures:</strong> one object, front or 3/4 view, filling most of the frame, plain background (the background is cut out for you). Use only pictures you made or have the rights to.</li>
-      <li><strong>No FBX?</strong> Install Blender (free) so it can make the FBX; the GLB is always there.</li>
       <li><strong>Memory:</strong> 16 GB RAM works with the Windows pagefile on; 32 GB is recommended. Close big programs while a model generates.</li>
     </ul>
     <p class="note">Picture&rarr;3D is Powered by Tencent Hunyuan (Tencent Hunyuan 3D 2.0 Community License). In the <strong>EU, UK and South Korea</strong> your region blocks the 3D generation engine (picture&rarr;3D is turned off); everything else in GameDevelopmentBot works. Don&rsquo;t use its 3D output to train or improve other AI models.</p>
@@ -141,13 +138,13 @@ Win by clearing all enemies.</pre>
     <p>On Unity, after the first build it may also continue with asset questions one at a time (describe it, &ldquo;my assets&rdquo;, &ldquo;free&rdquo;, or &ldquo;skip&rdquo;). You can ask for a change at any time.</p>
 
     <h2>6. Work on a game you already built</h2>
-    <p>Starting in 0.0.25, GameDevelopmentBot can work on a Unity or Unreal project you made outside the app. Update to the latest version first.</p>
-    <p>Click <strong>Open existing project</strong> in the left sidebar and pick the folder: for Unity, the project folder (the one that contains Assets) or the Assets folder itself; for Unreal, the folder that contains the <code>.uproject</code> file. You can also type a path in chat, for example <strong>open my game at D:\Games\MyGame</strong>. A path to the <code>.uproject</code> file works too.</p>
-    <p>It <strong>links the project where it already sits</strong>. Nothing is copied, moved, or changed by the link itself. A small entry is created under Documents\GameProjects for chat, an overview, backups, and later Windows builds (builds go to that GameProjects folder, not into your project). The linked chat then shows the project&rsquo;s scenes (or Unreal maps), scripts, and packages.</p>
+    <p>Starting in 0.0.25, GameDevelopmentBot can work on a Unity project you made outside the app. Update to the latest version first.</p>
+    <p>Click <strong>Open existing project</strong> in the left sidebar and pick the Unity project folder (the one that contains Assets) or the Assets folder itself. You can also type a path in chat, for example <strong>open my game at D:\Games\MyGame</strong>.</p>
+    <p>It <strong>links the project where it already sits</strong>. Nothing is copied, moved, or changed by the link itself. A small entry is created under Documents\GameProjects for chat, an overview, backups, and later Windows builds (builds go to that GameProjects folder, not into your project). The linked chat then shows the project&rsquo;s scenes, scripts, and packages.</p>
     <p>For Unity, it then <strong>asks before adding anything</strong> to your project: two small editor-only helper scripts in <code>Assets/Editor/GameDevelopmentBot</code>. They do not change your scenes, settings, or game code, and they are not included in your game build. You can delete that folder any time to remove them. Say yes if you want rebuilds and a detailed scene report from chat; say no if you prefer to add nothing. If you decline, it can still open the project, read scenes and scripts, make changes you ask for (with backups), and build from the scenes in File &gt; Build Settings.</p>
     <p>After it is linked, you can say things like:</p>
     <ul>
-      <li>&ldquo;open in unity&rdquo; (or &ldquo;open in unreal&rdquo;)</li>
+      <li>&ldquo;open in unity&rdquo;</li>
       <li>&ldquo;what does X do?&rdquo;</li>
       <li>&ldquo;add a day/night cycle&rdquo;</li>
       <li>&ldquo;fix the jump&rdquo;</li>
@@ -155,8 +152,6 @@ Win by clearing all enemies.</pre>
     </ul>
     <p>Be specific about the change you want &mdash; for example, which object, which axis, and by how much. Before GameDevelopmentBot changes a file, it backs that file up under Documents\GameProjects\&lt;Name&gt;\Backups. After a Unity code change, it runs a compile check and will try to fix errors.</p>
     <p>You need the project&rsquo;s <strong>exact Unity version installed in Unity Hub</strong> (Installs &gt; Install Editor &gt; Archive). Opening the project with a different Unity version upgrades it, and that is not easy to undo. If the matching editor is missing, GameDevelopmentBot will tell you the version to install. You can still ask it to open with another installed version anyway after you have a backup, but the default is to wait for the correct editor.</p>
-    <p>On Unreal, it can edit <strong>C++ only</strong> (files under Source and Config). It cannot edit Blueprint assets (<code>.uasset</code>) as text; for those it will explain the Blueprint steps instead of changing the asset for you.</p>
-
     <h2>7. First prompts you can copy</h2>
     <p>A paragraph with your list of wants, then change the details to yours:</p>
     <pre class="prompt-ex" tabindex="0">Cozy farming sim called Maple Hollow. You plant crops, water them and sell the harvest at the market.
@@ -181,11 +176,10 @@ Also: add a wooden watchtower, make it foggy, and show a photo counter on screen
     <ul>
       <li><strong>Update first.</strong> Picture&rarr;3D is new in 0.0.28. Reading a whole pasted plan with at most one question is new in 0.0.27; linking a game you already built is in 0.0.25 and later. Update GameDevelopmentBot, then try again.</li>
       <li><strong>It keeps asking questions.</strong> On 0.0.27 or later, paste the whole plan in one message (a paragraph or a list) in a <strong>new chat</strong>, or add &ldquo;just do it&rdquo;. If you are halfway through the one-at-a-time questions, pasting your plan or saying &ldquo;just do it&rdquo; finishes them with defaults and starts the build.</li>
-      <li><strong>Unity or Unreal must be installed</strong> if you want GameDevelopmentBot to open and build the project. With Unreal Editor installed, it can create the Unreal project and package a playable Windows build. Blender helps for one-of-a-kind assets. Design and docs still work without an engine.</li>
+      <li><strong>Unity must be installed</strong> if you want GameDevelopmentBot to open and build the project. You need Unity standalone on Windows 10 or 11, 64-bit.</li>
       <li><strong>Linked Unity projects need the exact editor version</strong> that project was made with, installed in Unity Hub. A different version can upgrade the project in a way that is hard to undo.</li>
-      <li><strong>Unreal Blueprints.</strong> GameDevelopmentBot can change C++ in your linked Unreal project. It cannot edit Blueprint assets directly.</li>
       <li><strong>Start the app and enter your key.</strong> After you install, start GameDevelopmentBot and paste the license key from this website.</li>
-      <li><strong>Owned packs are missing from the list.</strong> Owning a pack in your Unity or Fab account is not enough until it is downloaded on this PC. Download it in Package Manager &gt; My Assets (or the Fab library), then say &ldquo;rescan&rdquo; or &ldquo;use my assets&rdquo;.</li>
+      <li><strong>Owned packs are missing from the list.</strong> Owning a pack in your Unity account is not enough until it is downloaded on this PC. Download it in Package Manager &gt; My Assets, then say &ldquo;rescan&rdquo; or &ldquo;use my assets&rdquo;.</li>
       <li><strong>Gray square blocks in the game.</strong> Placeholders were used for missing packs, or the asset step was skipped with &ldquo;just build&rdquo; / &ldquo;continue with placeholders&rdquo;. Import or download real packs, then ask in chat to use them and rebuild.</li>
       <li><strong>Internet.</strong> You need a connection to install GameDevelopmentBot and Ollama, to download models the first time, and to download asset packs. Day-to-day local AI runs on your PC. Optional cloud models in Settings send prompts off the PC and also need internet.</li>
       <li><strong>Hardware.</strong> Windows 10 or 11 (64-bit), and an NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer, with at least 8 GB VRAM (12 GB recommended). See <a href="index.html#requirements">Requirements</a>.</li>

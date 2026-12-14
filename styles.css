@@ -4,12 +4,12 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Inter,sans-s
 a{color:var(--blue2);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 header.nav{position:sticky;top:0;z-index:10;background:rgba(7,13,28,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
-.nav-buy{display:flex;align-items:center;gap:8px;flex-shrink:0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:64px;height:auto;gap:10px 16px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}
+.nav-buy{display:flex;align-items:center;gap:8px;flex:1 1 100%;justify-content:flex-end}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--txt)}
 .brand img{width:36px;height:36px}
-.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
-.nav ul a{color:var(--mut);font-size:.95rem}
+.nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex:1 1 auto;justify-content:flex-end;flex-wrap:wrap}
+.nav ul a{color:var(--mut);font-size:.95rem;white-space:nowrap}
 .btn{display:inline-block;padding:12px 22px;border-radius:12px;font-weight:700;border:1px solid transparent;transition:.15s}
 .btn:hover{text-decoration:none;transform:translateY(-1px)}
 .btn-primary{background:linear-gradient(135deg,var(--blue),#1d4ed8);color:#fff;box-shadow:0 8px 24px rgba(59,130,246,.35)}
@@ -18,6 +18,7 @@ header.nav{position:sticky;top:0;z-index:10;background:rgba(7,13,28,.8);backdrop
 body:not(.buy-live) .when-live{display:none !important}
 body.buy-live .when-soon{display:none !important}
 .hero{padding:88px 0 28px;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.hero > *{min-width:0}
 .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:700;margin-bottom:12px}
 h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.08;margin:0 0 16px}
 h1 .chrome{background:var(--chrome);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -67,9 +68,9 @@ ul.check.human li::before{background:var(--red)}
 details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700}details p{color:var(--mut);margin:10px 0 0}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:.9rem;text-align:center}
-@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:56px;text-align:center}.lead{margin:0 auto}.cta,.pills{justify-content:center}.hero-demo{margin-top:8px}.pipeline{grid-template-columns:1fr 1fr}.grid3,.split{grid-template-columns:1fr}.nav ul{display:none}.nav .wrap{height:auto;min-height:64px;padding-top:10px;padding-bottom:10px}}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding-top:56px;text-align:center}.lead{margin:0 auto}.cta,.pills{justify-content:center}.hero-demo{margin-top:8px}.pipeline{grid-template-columns:1fr 1fr}.grid3,.split{grid-template-columns:1fr}.nav ul{display:none}.nav .wrap{height:auto;min-height:64px;padding-top:10px;padding-bottom:10px}.nav-buy{justify-content:stretch}.nav-buy .btn-sm{display:block;width:100%;white-space:normal;text-align:center}}
 @media (max-width:420px){.nav-buy .btn-sm{padding:8px 10px;font-size:.82rem}}
-@media (max-width:480px){.pipeline{grid-template-columns:1fr}}
+@media (max-width:480px){.pipeline{grid-template-columns:1fr}h1{font-size:1.7rem}}
 
 /* Legal pages */
 .legal-page{max-width:760px;padding-top:40px;padding-bottom:64px}
@@ -105,7 +106,7 @@ details .waitlist-form{margin-top:14px}
 .waitlist-row{display:flex;gap:10px;flex-wrap:wrap;align-items:stretch}
 .waitlist-form input[type="email"]{flex:1 1 220px;min-width:0;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:#0a1328;color:var(--txt);font:inherit}
 .waitlist-form input[type="email"]:focus{outline:2px solid var(--blue);outline-offset:1px}
-.waitlist-form button.btn{cursor:pointer;font:inherit;flex:0 0 auto}
+.waitlist-form button.btn{cursor:pointer;font:inherit;flex:0 1 auto;max-width:100%;white-space:normal;text-align:center}
 .waitlist-form button.btn:disabled{opacity:.7;transform:none;cursor:wait}
 .waitlist-privacy{margin-top:8px}
 .waitlist-msg{margin:10px 0 0;font-weight:700}

@@ -31,7 +31,7 @@ GameDevelopmentBot builds the project on your machine, and you can open it in Un
 - Internet again for optional online work: downloading assets, web research, and anything else that pulls from the network
 - In the European Union, the United Kingdom, and South Korea, the 3D generation engine (picture-to-3D) is blocked. The 3D generator’s license (Tencent Hunyuan 3D 2.0 Community License) does not cover those regions, so that one feature stays off and is never downloaded there. Everything else works.
 
-### Price (public — coming soon to Steam and Epic)
+### Price (public — coming soon to Steam)
 $99 Early Access, one-time. The price rises to $119 at 1.0. Checkout is not open on the website. Direct people to the waitlist on gamedevelopmentbot.com.
 
 ### Checkout links

@@ -1,13 +1,13 @@
 {
-  "version": "0.0.32",
-  "display": "V0.32",
-  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.32.zip",
-  "sha256": "0d7ba7a66ae5a1f17838352e2f4861404a150648c9faafc3d2adee20449434c5",
-  "size": 3368971,
-  "released": "2026-11-30",
-  "notes": "GameDevelopmentBot V0.32: Setup now installs Python, Ollama and the AI model for you and closes a running GameDevelopmentBot first. Games follow your words more closely: colours you ask for (a red truck, an orange sky) are applied and checked, no trees in a desert or city game, rivals use real vehicle models, enemies never look like a plain copy of the player without telling you, and the first zombie waves give you a fair start. The model list is filled on first launch, the window no longer turns white after you close a game, 'rebuild' in an older game's chat rebuilds that game, and no more 'tasklist.exe - Application Error' pop-ups. Also: the camera always stays on your player, clothing and sign colours you name (a red jacket, purple neon signs) are applied, 'no trees' also removes green grass and hills, night games stay bright enough to play, Setup sends your license key privately and closes Ollama's welcome window, and the progress bar follows the job you are on.",
+  "version": "0.0.33",
+  "display": "V0.33",
+  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.33.zip",
+  "sha256": "ba320f09b871086ea6592148999371a09c5f622860510c58444b0fb6bc194f59",
+  "size": 18589263,
+  "released": "2026-12-21",
+  "notes": "GameDevelopmentBot V0.33 (Early Access): 7 of 7 buyer tests passed across 6 genres (racing, shooter, RPG, action-adventure, horror, survival) plus importing an existing Unity project. Includes Fix Cycle 13 fixes and updated Setup installer.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "19ff48a451b5ce3553c1b9af3c60943d94ebc779d435e9e4cfc19fafa5777eb2",
-  "setup_size": 4960416,
-  "signature": "iG93nO7w98TaSHYrd3Z5mS8QhEzi+uSduRrqTRauJDKec14fLA+IARH9f57DOdaAlYEKeiQK1ppOaPJnQ302Aw=="
+  "setup_sha256": "5098ea16b45c593bb7a679f4a1ed3670ef9e8511e18cb9e19b49d649af43ea29",
+  "setup_size": 19539947,
+  "signature": "eo0b0UuZJwGarm1ae7C6b3paIUCbM/sK4bsh+a6ZvC7zB4IuYw6JUG6fiyZPLz3MqO+n2kkzotSs/GdIzbAzAg=="
 }

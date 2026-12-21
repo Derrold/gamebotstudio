@@ -16,7 +16,7 @@ GameDevelopmentBot builds the project on your machine, and you can open it in Un
 - **Change loop:** ask for changes in plain language — a faster car, tougher enemies, a new quest — and rebuild
 - **Yours:** projects stay on your machine as normal Unity projects
 
-**Supported genres.** Racing, Shooter, RPG, and Action/Adventure. Expansions during Early Access are included.
+**Supported genres.** Racing, Shooter, RPG, Action/Adventure, Horror, and Survival. Expansions during Early Access are included.
 
 **Local AI on your GPU.** 8 GB VRAM minimum, 12 GB recommended. NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer. One-time price: no subscriptions and no per-prompt token bills. Local AI stays on your machine. Internet is still needed to install and download models, and later for asset downloads and other online steps.
 **You stay in charge.** The Unity project stays on your PC. Creative calls are yours. If you later release a game, store accounts, tax forms, and publish clicks stay with you.

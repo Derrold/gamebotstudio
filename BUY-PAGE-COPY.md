@@ -38,7 +38,7 @@ USD 99 Early Access, one-time. The price rises to $119 at 1.0. Checkout is not o
 
 The installer is code-signed. Publisher: Derrold Deatherage.
 
-Current Early Access installer: GameDevelopmentBot-Setup-0.0.33.exe for Windows 64-bit. SHA-256: E4FC72EB9FC2C03A532AE81D902FC33B079EBB4E923B7F0FCA443A108728F91E. Do not commit the installer or any binary download into this repo.
+Current Early Access installer: GameDevelopmentBot-Setup-0.0.34.exe for Windows 64-bit. SHA-256: AA5933506EDDEBC023C2FE2313BCC7DDA6D264D1CDA986A50423299375DA412A. Do not commit the installer or any binary download into this repo.
 
 ### Checkout links
 Leave `var BUY_LIVE = false` in `index.html` until Derrold turns sales back on. Do not publish payment links on the site or in this file while checkout is off.

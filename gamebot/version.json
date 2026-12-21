@@ -1,13 +1,13 @@
 {
-  "version": "0.0.33",
-  "display": "V0.33",
-  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.33.zip",
-  "sha256": "93c180c4ba15772e496e7d258339f34c1c39187a83972a0669fc0930963bfc04",
-  "size": 18598847,
+  "version": "0.0.34",
+  "display": "V0.34",
+  "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.34.zip",
+  "sha256": "f671141cfec1f6d4622c4a6ee2579a6afc116823f4dcc016d7f28aa94a8721ba",
+  "size": 18593555,
   "released": "2026-12-21",
-  "notes": "GameDevelopmentBot V0.33 (Early Access): 7 of 7 buyer tests passed across 6 genres (racing, shooter, RPG, action-adventure, horror, survival) plus importing an existing Unity project. Includes Fix Cycle 13 fixes and updated Setup installer.",
+  "notes": "GameDevelopmentBot V0.34 (Early Access): 7 of 7 buyer tests passed across 6 genres (racing, shooter, RPG, action-adventure, horror, survival) plus importing an existing Unity project. Hides internal lighting, hero, gate, and look error text from the buyer UI on playable builds.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "e4fc72eb9fc2c03a532ae81d902fc33b079ebb4e923b7f0fca443a108728f91e",
-  "setup_size": 19562992,
-  "signature": "a3KRwGtdN8WuPRqnTsZ1oQ911cvS6q6fNEYf7rrcBO844h7K80RdK83JrF2HKjj9aPLXth/52C0ryFWZHjagCw=="
+  "setup_sha256": "aa5933506eddebc023c2fe2313bcc7dda6d264d1cda986a50423299375da412a",
+  "setup_size": 19567368,
+  "signature": "F7h333rcOBtxEQSC7jabhWb3PUOEpmUB+ZOoNAg9fi/3DzMJloQafVVIWyUOkntep3K3aA4H6X++/Vua084XBw=="
 }

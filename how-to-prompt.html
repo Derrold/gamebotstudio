@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How to prompt GameDevelopmentBot — AlphaMax Studios</title>
-<meta name="description" content="How to describe your game to GameDevelopmentBot 0.0.32: paste your whole plan in one message, turn a picture into a 3D model, at most one question, every task done in order, real models instead of gray placeholders, after-build changes, and how to work on a Unity project you already built.">
+<meta name="description" content="How to describe your game to GameDevelopmentBot Early Access: paste your whole plan in one message, turn a picture into a 3D model, at most one question, every task done in order, real models instead of gray placeholders, after-build changes, and how to work on a Unity project you already built.">
 <meta property="og:title" content="How to prompt GameDevelopmentBot">
 <meta property="og:site_name" content="GameDevelopmentBot">
 <meta property="og:type" content="website">
@@ -48,7 +48,7 @@
 <main>
   <section class="wrap legal-page guide-page">
     <h1>How to prompt GameDevelopmentBot</h1>
-    <p class="legal-meta">A short guide for GameDevelopmentBot 0.0.32 &mdash; your first game, better builds, and working on a project you already made.</p>
+    <p class="legal-meta">A short guide for GameDevelopmentBot Early Access build V0.33 &mdash; your first game, better builds, and working on a project you already made.</p>
 
     <p>Write in plain words, as if you were briefing a teammate. <strong>Paste your whole plan in one message</strong>: the game idea plus every feature or change you want, as a paragraph or a list. Starting in 0.0.27, GameDevelopmentBot reads all of it, fills in sensible defaults for anything you left out, asks <strong>at most one short question</strong> (only if it really needs an answer), then builds the game and works through your list in order, telling you what it did for each item.</p>
 
@@ -64,7 +64,7 @@
 Win by clearing all enemies.</pre>
     <p>GameDevelopmentBot works out the title, genre, engine, core loop, story, goals, setting and art style from your plan. Anything you did not say gets a sensible default, and it shows you what it picked so you can change it later. It then asks <strong>one</strong> combined question only when something is truly required:</p>
     <ul>
-      <li><strong>Engine:</strong> Unity standalone on Windows 10 or 11, 64-bit. GameDevelopmentBot builds a normal Unity project on your PC.</li>
+      <li><strong>Engine:</strong> Unity Hub + Unity 6000.x editor to build Unity games on Windows 64-bit. GameDevelopmentBot builds a normal Unity project on your PC.</li>
       <li><strong>Assets</strong>, only if the game needs something you have no pack for (answer &ldquo;placeholder&rdquo; or &ldquo;store&rdquo;, for all of them or per item).</li>
     </ul>
     <p>Anything you don't answer uses the default (Unity, and placeholders for missing packs). Say <strong>just do it</strong> or <strong>use defaults</strong> in your plan and it skips the question and starts right away. It never goes back to the start of the questions.</p>
@@ -176,13 +176,14 @@ Also: add a wooden watchtower, make it foggy, and show a photo counter on screen
     <ul>
       <li><strong>Update first.</strong> Picture&rarr;3D is new in 0.0.28. Reading a whole pasted plan with at most one question is new in 0.0.27; linking a game you already built is in 0.0.25 and later. Update GameDevelopmentBot, then try again.</li>
       <li><strong>It keeps asking questions.</strong> On 0.0.27 or later, paste the whole plan in one message (a paragraph or a list) in a <strong>new chat</strong>, or add &ldquo;just do it&rdquo;. If you are halfway through the one-at-a-time questions, pasting your plan or saying &ldquo;just do it&rdquo; finishes them with defaults and starts the build.</li>
-      <li><strong>Unity must be installed</strong> if you want GameDevelopmentBot to open and build the project. You need Unity standalone on Windows 10 or 11, 64-bit.</li>
+      <li><strong>Unity must be installed</strong> if you want GameDevelopmentBot to open and build the project. You need Unity Hub + Unity 6000.x editor on Windows 64-bit.</li>
+      <li><strong>Installer warning.</strong> The installer is not code-signed yet. When you run it, Windows may show a SmartScreen or &ldquo;unknown publisher&rdquo; warning. This is expected for this build. A signed build is coming. When it is ready, the signed installer will replace this one.</li>
       <li><strong>Linked Unity projects need the exact editor version</strong> that project was made with, installed in Unity Hub. A different version can upgrade the project in a way that is hard to undo.</li>
       <li><strong>Start the app and enter your key.</strong> After you install, start GameDevelopmentBot and paste the license key from this website.</li>
       <li><strong>Owned packs are missing from the list.</strong> Owning a pack in your Unity account is not enough until it is downloaded on this PC. Download it in Package Manager &gt; My Assets, then say &ldquo;rescan&rdquo; or &ldquo;use my assets&rdquo;.</li>
       <li><strong>Gray square blocks in the game.</strong> Placeholders were used for missing packs, or the asset step was skipped with &ldquo;just build&rdquo; / &ldquo;continue with placeholders&rdquo;. Import or download real packs, then ask in chat to use them and rebuild.</li>
       <li><strong>Internet.</strong> You need a connection to install GameDevelopmentBot and Ollama, to download models the first time, and to download asset packs. Day-to-day local AI runs on your PC. Optional cloud models in Settings send prompts off the PC and also need internet.</li>
-      <li><strong>Hardware.</strong> Windows 10 or 11 (64-bit), and an NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer, with at least 8 GB VRAM (12 GB recommended). See <a href="index.html#requirements">Requirements</a>.</li>
+      <li><strong>Hardware.</strong> Windows 64-bit, and an NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer, with 8 GB VRAM or more (12 GB recommended). See <a href="index.html#requirements">Requirements</a>.</li>
     </ul>
     <p>Questions: <a href="mailto:alphamaxstudios@gmail.com?subject=GameDevelopmentBot%20prompting%20help">alphamaxstudios@gmail.com</a> or <a href="https://discord.gg/4DDStUjdp" target="_blank" rel="noopener">Discord</a>.</p>
   </section>

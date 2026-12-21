@@ -2,12 +2,12 @@
   "version": "0.0.33",
   "display": "V0.33",
   "url": "https://gamebot-licenses.alphamaxstudios.workers.dev/v1/update/GameBot-0.0.33.zip",
-  "sha256": "ba320f09b871086ea6592148999371a09c5f622860510c58444b0fb6bc194f59",
-  "size": 18589263,
+  "sha256": "93c180c4ba15772e496e7d258339f34c1c39187a83972a0669fc0930963bfc04",
+  "size": 18598847,
   "released": "2026-12-21",
   "notes": "GameDevelopmentBot V0.33 (Early Access): 7 of 7 buyer tests passed across 6 genres (racing, shooter, RPG, action-adventure, horror, survival) plus importing an existing Unity project. Includes Fix Cycle 13 fixes and updated Setup installer.",
   "setup_url": "https://gamebot-licenses.alphamaxstudios.workers.dev/dl/",
-  "setup_sha256": "5098ea16b45c593bb7a679f4a1ed3670ef9e8511e18cb9e19b49d649af43ea29",
-  "setup_size": 19539947,
-  "signature": "eo0b0UuZJwGarm1ae7C6b3paIUCbM/sK4bsh+a6ZvC7zB4IuYw6JUG6fiyZPLz3MqO+n2kkzotSs/GdIzbAzAg=="
+  "setup_sha256": "e4fc72eb9fc2c03a532ae81d902fc33b079ebb4e923b7f0fca443a108728f91e",
+  "setup_size": 19562992,
+  "signature": "a3KRwGtdN8WuPRqnTsZ1oQ911cvS6q6fNEYf7rrcBO844h7K80RdK83JrF2HKjj9aPLXth/52C0ryFWZHjagCw=="
 }

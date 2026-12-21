@@ -36,9 +36,9 @@ GameDevelopmentBot builds the project on your machine, and you can open it in Un
 ### Price (public — Early Access)
 USD 99 Early Access, one-time. The price rises to $119 at 1.0. Checkout is not open on the website yet. Direct people to the waitlist on gamedevelopmentbot.com.
 
-The installer is not code-signed yet. When you run it, Windows may show a SmartScreen or "unknown publisher" warning. This is expected for this build. A signed build is coming. When it is ready, the signed installer will replace this one.
+The installer is code-signed. Publisher: Derrold Deatherage.
 
-Current Early Access installer: GameDevelopmentBot-Setup-0.0.33.exe for Windows 64-bit. SHA-256: 5098EA16B45C593BB7A679F4A1ED3670EF9E8511E18CB9E19B49D649AF43EA29. Do not commit the installer or any binary download into this repo.
+Current Early Access installer: GameDevelopmentBot-Setup-0.0.33.exe for Windows 64-bit. SHA-256: E4FC72EB9FC2C03A532AE81D902FC33B079EBB4E923B7F0FCA443A108728F91E. Do not commit the installer or any binary download into this repo.
 
 ### Checkout links
 Leave `var BUY_LIVE = false` in `index.html` until Derrold turns sales back on. Do not publish payment links on the site or in this file while checkout is off.

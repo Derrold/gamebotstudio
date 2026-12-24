@@ -139,3 +139,15 @@ details .waitlist-form{margin-top:14px}
 .guide-page .compare .card li{color:var(--mut);margin:0 0 8px}
 .guide-page .prompt-ex{margin:16px 0 8px;padding:18px 20px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:var(--txt);font:0.95rem/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-x:auto;user-select:all}
 @media (max-width:860px){.guide-page .compare{grid-template-columns:1fr}}
+
+/* PC check: "Will it run on my PC?" (hero) and "Quick PC check before you buy" (pricing) */
+.pc-check{margin-top:18px;padding:14px 18px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(180deg,var(--card),var(--bg2));text-align:left}
+.pc-check-title{margin:0 0 8px;font-weight:800;font-size:1rem;color:var(--txt)}
+.pc-check-list{margin:0;display:grid;gap:6px}
+.pc-check-list > div{display:grid;grid-template-columns:7.5rem 1fr;gap:10px}
+.pc-check dt{margin:0;color:var(--blue2);font-weight:700;font-size:.86rem;padding-top:1px}
+.pc-check dd{margin:0;color:var(--mut);font-size:.9rem;line-height:1.45}
+.pc-check-more{margin:8px 0 0;font-size:.88rem}
+.pc-check-buy{max-width:720px;margin:0 auto 22px}
+.pc-check-buy .pc-check-line{margin:0;color:var(--mut);font-size:.95rem;line-height:1.55}
+@media (max-width:560px){.pc-check-list > div{grid-template-columns:1fr;gap:0}}

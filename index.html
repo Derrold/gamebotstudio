@@ -84,6 +84,17 @@
         <span class="pill">USD 99 Early Access, one-time</span>
         <span class="pill">No account and no cloud needed</span>
       </div>
+      <div class="pc-check" id="pc-check" aria-labelledby="pc-check-title">
+        <p class="pc-check-title" id="pc-check-title">Will it run on my PC?</p>
+        <dl class="pc-check-list">
+          <div><dt>OS</dt><dd>Windows 10 or 11 (64-bit)</dd></div>
+          <div><dt>GPU</dt><dd>NVIDIA RTX 20 series or newer, or AMD RX 6000 series or newer &mdash; 8 GB VRAM minimum (12 GB recommended)</dd></div>
+          <div><dt>RAM</dt><dd>16 GB minimum (32 GB recommended for Picture &rarr; 3D)</dd></div>
+          <div><dt>Unity</dt><dd>Unity Hub + Unity 6000.x editor</dd></div>
+          <div><dt>Downloads &amp; disk</dt><dd>About 19 MB installer (GameDevelopmentBot-Setup-0.0.34.exe), plus the local AI model (about 4.7 GB) after activation. About 12 GB disk total. Optional Picture &rarr; 3D: about 20 GB download, about 25 GB free disk.</dd></div>
+        </dl>
+        <p class="pc-check-more"><a href="#requirements">Full requirements &rarr;</a></p>
+      </div>
     </div>
     <div class="hero-art">
       <svg width="300" height="300" style="width:min(300px,70vw);height:auto;filter:drop-shadow(0 20px 50px rgba(59,130,246,.45))" role="img" aria-label="GameDevelopmentBot robot mascot holding a controller"><use href="#gb-logo"/></svg>
@@ -205,7 +216,7 @@
         <div class="card"><h3>Ollama + local models</h3><p>GameDevelopmentBot&rsquo;s own offline model is the default and runs through Ollama on your PC. The AI model (about 4.7 GB) downloads after you activate with your license key. You can also use other Ollama models already on your PC, a local server such as LM Studio or llama.cpp, or &mdash; optionally &mdash; your own cloud API key. Cloud models need internet and send prompts off the PC.</p></div>
         <div class="card"><h3>Unity</h3><p>Unity Hub + Unity 6000.x editor to build Unity games. GameDevelopmentBot builds a normal Unity project on your PC and leaves it there for you to open and build.</p></div>
         <div class="card"><h3>Memory (RAM)</h3><p>16 GB RAM minimum (32 GB recommended for picture-to-3D). The Windows pagefile can stay on (the default).</p></div>
-        <div class="card"><h3>Disk space</h3><p>About 12 GB disk for the app, Python, Ollama and the AI model. About 25 GB free for the one-time picture &rarr; 3D setup, plus room for your projects.</p></div>
+        <div class="card"><h3>Disk space</h3><p>The Setup installer (GameDevelopmentBot-Setup-0.0.34.exe) is about 19 MB, and the AI model (about 4.7 GB) downloads after activation. About 12 GB disk for the app, Python, Ollama and the AI model. About 25 GB free for the one-time picture &rarr; 3D setup, plus room for your projects.</p></div>
         <div class="card"><h3>Where it&rsquo;s available</h3><p>Early Access is for Windows 64-bit and is available on this site through Stripe checkout. Picture-to-3D is turned off in the EU, UK and South Korea; everything else works. The 3D generator&rsquo;s license (Tencent Hunyuan 3D 2.0 Community License) does not cover those regions, so the app turns that one feature off and never downloads it there.</p></div>
         <div class="card"><h3>Internet</h3><p>Needed to install GameDevelopmentBot and Ollama and to download models. Day-to-day local AI runs on your PC with no cloud LLM subscription. Downloading assets, web research, optional cloud models, and other online steps still need a connection. Cloud models send prompts off the PC.</p></div>
       </div>
@@ -262,6 +273,10 @@
         <style>
           .proof-clip .video-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#05070f}
         </style>
+        <div class="pc-check pc-check-buy" aria-labelledby="pc-check-buy-title">
+          <p class="pc-check-title" id="pc-check-buy-title">Quick PC check before you buy</p>
+          <p class="pc-check-line">Windows 10/11 64-bit &middot; NVIDIA RTX 20 series+ or AMD RX 6000 series+ with 8 GB+ VRAM &middot; 16 GB+ RAM &middot; Unity Hub + Unity 6000.x &middot; About 19 MB installer + about 4.7 GB AI model, about 12 GB disk. <a href="#requirements">Full requirements &rarr;</a></p>
+        </div>
         <div class="cta" style="justify-content:center">
           <a id="buy-stripe" class="btn btn-primary" data-checkout="stripe" href="https://buy.stripe.com/9B63cu5h60bR39AdtjgUM00" rel="noopener noreferrer">Buy GameDevelopmentBot &mdash; USD 99</a>
         </div>

@@ -75,19 +75,6 @@
       <p class="lead">Describe a game in plain English and get a playable Windows game built in Unity. GameDevelopmentBot runs on your own PC with a local AI model. No account and no cloud needed. Early Access is USD 99, one-time. Ask for changes in plain language — a faster car, tougher enemies, a new quest — and rebuild. Your projects stay on your machine as normal Unity projects.</p>
       <p class="coming-soon-line"><strong>Early Access is USD 99, one-time.</strong></p>
       <div class="cta"><a class="btn btn-primary" data-checkout="stripe" href="https://buy.stripe.com/9B63cu5h60bR39AdtjgUM00" rel="noopener noreferrer">Buy GameDevelopmentBot &mdash; USD 99</a></div>
-      <p class="note waitlist-why">Want Early Access news? Join the waitlist.</p>
-      <form class="waitlist-form" action="https://formsubmit.co/ajax/alphamaxstudios@gmail.com" method="POST" id="waitlist">
-          <input type="hidden" name="_subject" value="GameDevelopmentBot waitlist signup">
-          <input type="hidden" name="_captcha" value="false">
-          <input type="text" name="_honey" class="waitlist-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div class="waitlist-row">
-            <label class="visually-hidden" for="waitlist-email-hero">Email</label>
-            <input type="email" name="email" id="waitlist-email-hero" required placeholder="you@email.com" autocomplete="email">
-            <button type="submit" class="btn btn-ghost">Join the waitlist</button>
-          </div>
-          <p class="waitlist-msg" role="status" hidden></p>
-          <p class="note waitlist-privacy">We'll only email you about Early Access news.</p>
-      </form>
       <div class="cta">
         <a class="btn btn-ghost" href="#pipeline">See how it works</a>
       </div>
@@ -255,6 +242,26 @@
         <p class="note">The current Early Access installer is GameDevelopmentBot-Setup-0.0.34.exe for Windows 64-bit. SHA-256: <span class="sha256">AA5933506EDDEBC023C2FE2313BCC7DDA6D264D1CDA986A50423299375DA412A</span></p>
         <p class="note"><strong>Installer notice:</strong> The installer is code-signed. Publisher: Derrold Deatherage.</p>
         <p class="note">The AI model (about 4.7 GB) downloads after you activate with your license key. After you pay, your license key and the GameDevelopmentBot Setup download appear on this page.</p>
+        <!-- Proof clip: real V0.34 prompt -> local AI build -> ready to play -> real Unity gameplay -->
+        <figure class="video-card proof-clip" style="max-width:860px;margin:22px auto 26px">
+          <div class="video-frame">
+            <video
+              controls
+              muted
+              playsinline
+              preload="metadata"
+              poster="demos/site_proof_poster.jpg"
+              aria-label="GameDevelopmentBot proof demo: plain-English prompt, local AI build, ready to play, real Unity gameplay">
+              <source src="demos/site_proof_demo.mp4" type="video/mp4">
+              Your browser does not support embedded video.
+              <a href="demos/site_proof_demo.mp4">Download the proof demo</a>.
+            </video>
+          </div>
+          <figcaption>Real proof: a plain-English prompt in GameDevelopmentBot Early Access V0.34, the local AI build on the PC, the ready-to-play Windows .exe, and real Unity gameplay built by GameDevelopmentBot.</figcaption>
+        </figure>
+        <style>
+          .proof-clip .video-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#05070f}
+        </style>
         <div class="cta" style="justify-content:center">
           <a id="buy-stripe" class="btn btn-primary" data-checkout="stripe" href="https://buy.stripe.com/9B63cu5h60bR39AdtjgUM00" rel="noopener noreferrer">Buy GameDevelopmentBot &mdash; USD 99</a>
         </div>
